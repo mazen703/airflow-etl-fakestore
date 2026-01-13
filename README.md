@@ -76,7 +76,4 @@ docker compose up -d
     Target DB (External Access): localhost:5433
 
 📊  Pipeline Logic
-
-    Idempotency: The pipeline uses a TRUNCATE strategy in the create_table task to ensure that re-running the DAG doesn't result in duplicate primary key violations.
-
     Error Handling: Implemented response.raise_for_status() for API calls and PostgresHook for secure database transactions.
