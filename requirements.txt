@@ -1,0 +1,5 @@
+apache-airflow-providers-postgres
+apache-airflow-providers-http
+pendulum
+requests
+pandas
